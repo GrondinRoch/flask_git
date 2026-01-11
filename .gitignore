@@ -1,0 +1,16 @@
+# Environnement virtuel
+venv/
+
+# Fichiers Python
+__pycache__/
+*.pyc
+
+# Fichiers d’environnement
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
