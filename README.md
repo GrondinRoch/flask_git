@@ -49,9 +49,15 @@ git clone https://github.com/<ton-pseudo>/test.git
 cd test
 
 ### 2.Créer un environnement virtuel
+sous linux:
 
 python3.13 -m venv .venv
 source .venv/bin/activate
+
+ou sous windows:
+python3.13 -m venv .venv
+ .venv/scripts/activate
+
 
 ### 3. Installer les dependances
 pip install -r requirements.txt
