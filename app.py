@@ -12,9 +12,9 @@ def index():
 def about():
     return render_template("about.html")
 
-@app.route("/apropos")
+@app.route("/contact")
 def apropos():
-    return render_template("apropos.html")
+    return render_template("contact.html")
 
 if __name__ == "__main__":
     app.run(debug=app.config["DEBUG"])
